@@ -1,0 +1,17 @@
+model:
+  name: "InvestigationSLM-v3"
+  num_layers: 6
+  hidden_size: 512
+  num_attention_heads: 8
+  intermediate_size: 2048
+  vocab_size: 32768
+  num_incident_types: 12
+  num_kill_chain_phases: 7
+  num_severity_levels: 5
+  evidence_embed_dim: 128
+  num_scope_vectors: 10
+training:
+  learning_rate: 3.0e-4
+  num_train_epochs: 25
+  per_device_train_batch_size: 64
+  early_stopping_patience: 5

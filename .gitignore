@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# Local prototypes / recordings (DO NOT COMMIT)
+Prototype/
+*.mov
+*.mp4
